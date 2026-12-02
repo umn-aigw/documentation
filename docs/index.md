@@ -28,7 +28,6 @@
 > [!IMPORTANT]
 > **Approved Data & Current Scope**
 > * **Permitted Data:** Approved only for **Public** and **Private-Restricted** data. Protected Health Information (**PHI/HIPAA**) and **Private Highly Restricted** data are not supported.
-> * **Current Exclusions:** Model Context Protocol (**MCP**) servers and **Vector Databases (RAG)** are excluded from this phase.
 > * **Service Availability:** During our pilot and early General Availability rollout, immediate downtime may occur if we must apply zero-day security updates.
 
 ## What You Get
