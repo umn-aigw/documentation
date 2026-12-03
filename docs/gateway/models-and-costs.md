@@ -51,7 +51,7 @@ const models = [
   ["OpenAI", "mantle-gpt-5.4", "responses, Vision, Reasoning, Function Calling", "Public", "$2.75", "$16.50"],
   ["OpenAI", "mantle-gpt-5.5", "responses, Vision, Reasoning, Function Calling", "Public", "$5.50", "$33.00"],
   ["OpenAI", "mantle-gpt-5.6-luna", "responses, Vision, Reasoning, Function Calling", "Public", "$0.2200", "$1.32"],
-  ["OpenAI", "mantle-gpt-5.6-sol", "responses, Vision, Reasoning, Function Calling", "Public", "$4.40", "$22.00"],
+  ["OpenAI", "mantle-gpt-5.6-sol", "responses, Vision, Reasoning, Function Calling", "Public", "$5.50", "$33.00"],
   ["OpenAI", "mantle-gpt-6-astra", "responses, Vision, Reasoning, Function Calling", "Public", "$11.00", "$55.00"],
   ["OpenAI", "mantle-gpt-6-luna", "responses, Vision, Web Search, Reasoning, Function Calling", "Public, Private-Restricted", "$0.1100", "$0.5500"],
   ["OpenAI", "mantle-gpt-6-sol", "responses, Vision, Web Search, Reasoning, Function Calling", "Public, Private-Restricted", "$2.20", "$11.00"],
