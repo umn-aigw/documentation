@@ -16,7 +16,7 @@ const models = [
   ["Google", "gemini-3.1-flash-image", "image_generation, Vision, Web Search", "Public", "$0.5000", "$3.00"],
   ["Google", "gemini-3.1-pro-preview", "chat, Vision, Web Search, Url Context, Reasoning, Function Calling", "Public", "$2.00", "$12.00"],
   ["Google", "gemini-3.5-flash-lite", "chat, Vision, Web Search, Url Context, Reasoning, Function Calling", "Public", "$0.3000", "$2.50"],
-  ["Google", "gemini-3.5-transcribe", "audio_transcription", "Public, Private-Restricted", "N/A", "$12.00"],
+  ["Google", "gemini-3.5-transcribe", "audio_transcription", "Public, Private-Restricted", "$2.00", "$12.00"],
   ["Google", "gemini-3.5-transcribe-live-preview", "audio_transcription, Realtime", "Public", "$3.50", "$21.00"],
   ["Google", "gemini-3.5-transcribe-preview", "audio_transcription", "Public", "$2.00", "$12.00"],
   ["Google", "gemini-3.7-flash", "chat, Vision, Web Search, Url Context, Reasoning, Function Calling", "Public", "$0.7500", "$3.75"],
