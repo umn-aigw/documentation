@@ -2,6 +2,9 @@
 
 The AI Gateway uses team-scoped API keys.
 
+> [!NOTE]
+> Coming soon: signing in with your University (Entra ID) account instead of a key. It is not enabled yet, and keys will keep working. See [Sign In With Entra ID](/gateway/keyless-access).
+
 ## Why Team-Scoped Keys Matter
 
 Each key is tied to a team for usage accounting and chargeback. If you belong to multiple teams, you may need separate keys for each project.

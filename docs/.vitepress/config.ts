@@ -44,6 +44,8 @@ export default defineConfig({
             { text: "Overview", link: "/" },
             { text: "Getting Started", link: "/gateway/getting-started" },
             { text: "API Keys and Access", link: "/gateway/using-api-keys" },
+            { text: "Sign In With Entra ID (Coming Soon)", link: "/gateway/keyless-access" },
+            { text: "How to Get a Token (Coming Soon)", link: "/gateway/how-to-get-a-token" },
             { text: "Models, Pricing, and Limits", link: "/gateway/models-and-costs" },
             { text: "Coding Tools Integration", link: "/gateway/coding-tools" },
             { text: "Support and Roadmap", link: "/gateway/support-and-roadmap" },
