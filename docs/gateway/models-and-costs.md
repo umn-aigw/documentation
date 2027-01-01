@@ -35,7 +35,7 @@ const models = [
   ["OpenAI", "gpt-5.4-pro", "responses, Vision, Web Search, Reasoning, Function Calling", "Public", "$30.00", "$180.00"],
   ["OpenAI", "gpt-5.5", "chat, Vision, Web Search, Reasoning, Function Calling", "Public", "$5.00", "$30.00"],
   ["OpenAI", "gpt-5.6-luna", "chat", "Public", "$0.2000", "$1.20"],
-  ["OpenAI", "gpt-5.6-sol", "chat", "Public", "$4.00", "$20.00"],
+  ["OpenAI", "gpt-5.6-sol", "chat", "Public", "$5.00", "$30.00"],
   ["OpenAI", "gpt-5.6-terra", "chat", "Public", "$2.20", "$13.20"],
   ["OpenAI", "gpt-6-astra", "chat", "Public", "$10.00", "$50.00"],
   ["OpenAI", "gpt-6-luna", "chat, Vision, Web Search, Reasoning, Function Calling", "Public", "$0.1000", "$0.5000"],
